@@ -111,5 +111,46 @@
     "DownloadLinkTesting": "https://github.com/redraker/AH/releases/download/kr-6.1.1.8/latest.zip",
     "LastUpdate": 1798479086,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Critical_Impact",
+    "Name": "Allagan Tools (KR)",
+    "InternalName": "InventoryTools",
+    "AssemblyVersion": "15.1.1.1",
+    "Description": "소지품과 보관 위치를 검색하고 아이템 획득처와 장터 가격을 확인할 수 있습니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/ITools",
+    "Tags": [
+      "Inventory",
+      "Sorting",
+      "Filtering",
+      "ITools",
+      "KR",
+      "한국어",
+      "소지품",
+      "알라그",
+      "아라간툴"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/banner1.png",
+      "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/screenshot1.png",
+      "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/screenshot2.png",
+      "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/screenshot3.png",
+      "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/screenshot4.png"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/icon.png",
+    "Punchline": "캐릭터와 집사의 보유 아이템을 한 번에 검색하세요.",
+    "Changelog": "설정 및 아이템 획득처 번역 추가, 가격 천 단위 콤마 표기",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
+    "LastUpdate": 1798480251,
+    "DownloadCount": 0
   }
 ]
