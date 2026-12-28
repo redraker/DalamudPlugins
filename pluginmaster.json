@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "Author": "The Combat Reborn Team",
+    "Name": "BossMod Reborn (KR)",
+    "InternalName": "BossModReborn",
+    "AssemblyVersion": "7.5.8.40",
+    "Description": "보스 전투를 간편하게 도와드립니다. 보스 레이더, 기믹 힌트, 자동 이동 기능을 제공하며, 옵션으로 WrathCombo 포지셔닝 연동을 지원합니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/BmR",
+    "Tags": [
+      "combat",
+      "boss",
+      "dodge",
+      "mechanics",
+      "pve",
+      "raids",
+      "trials",
+      "BMR",
+      "KR",
+      "한국어"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image1.png",
+      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image2.png",
+      "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image3.png"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
+    "Punchline": "레이드 기믹, 이제 놓치지 마세요.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/BmR/releases/download/7.5.8.40/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/BmR/releases/download/7.5.8.40/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/BmR/releases/download/7.5.8.40/latest.zip",
+    "LastUpdate": 1798477595,
+    "DownloadCount": 0
+  }
+]
