@@ -1,0 +1,39 @@
+name: Allagan Tools Korean release
+on:
+  push:
+    branches: ['build/itools-15111']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/ITools
+          ref: bbe9db1873c870434a4273425427ffc2a3845e8c
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build Allagan Tools
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build InventoryTools/InventoryTools.csproj -c Release -p:Version=15.1.1.1 -p:AssemblyVersion=15.1.1.1 -p:FileVersion=15.1.1.1
+      - name: Verify installation archive
+        run: |
+          $file = Get-ChildItem InventoryTools/bin/Release -Recurse -Filter latest.zip | Select-Object -First 1
+          Expand-Archive $file.FullName package
+          Copy-Item LICENSE package/LICENSE.txt
+          $m = Get-Content package/InventoryTools.json -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path package/InventoryTools.dll).Path)
+          if ($dll.Version.ToString() -ne '15.1.1.1' -or $m.AssemblyVersion -ne '15.1.1.1' -or $m.Name -ne 'Allagan Tools (KR)') { throw 'Manifest mismatch' }
+          Compress-Archive -Path package/* -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AllaganTools-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
