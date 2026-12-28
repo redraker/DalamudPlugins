@@ -32,8 +32,13 @@ jobs:
             if (!(Test-Path "package/$file")) { throw "Missing $file" }
           }
           Copy-Item LICENSE package/LICENSE.txt
-          Get-ChildItem package -File -Exclude latest.zip | Compress-Archive -DestinationPath latest.zip
-          Get-ChildItem package -Directory -Exclude AutoHook | Compress-Archive -Update -DestinationPath latest.zip
+          $files = Get-ChildItem package | Where-Object { $_.Name -notin 'AutoHook','latest.zip' }
+          Compress-Archive -LiteralPath $files.FullName -DestinationPath latest.zip
+          $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path latest.zip))
+          foreach ($entry in 'AutoHook.json','AutoHook.dll','ko/AutoHook.resources.dll','PunishLib.dll','AutoHook.FishSolver.dll','Data/FishData/fish_list.json','Data/FishData/spot_pools.json','LICENSE.txt') {
+            if (!$zip.GetEntry($entry).Length) { throw "Archive missing $entry" }
+          }
+          $zip.Dispose()
       - uses: actions/upload-artifact@v4
         with:
           name: AutoHook-KR
