@@ -78,5 +78,38 @@
     "DownloadLinkTesting": "https://github.com/redraker/GBR/releases/download/1.0.0.2/latest.zip",
     "LastUpdate": 1798478477,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Det",
+    "Name": "AutoHook (KR)",
+    "InternalName": "AutoHook",
+    "AssemblyVersion": "6.1.1.8",
+    "MinimumDalamudVersion": "14.0.0.0",
+    "Description": "물고기와 입질 유형에 따라 낚아채기 조건을 설정할 수 있습니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/AH",
+    "Tags": [
+      "Gathering",
+      "Fishing",
+      "AH",
+      "KR",
+      "한국어",
+      "낚시",
+      "오토훅"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://s3.puni.sh/media/plugin/47/icon-k1slevjorpo.png",
+    "Punchline": "입질에 맞춰 자동으로 낚아챕니다.",
+    "Changelog": "물고기 및 낚시터 데이터 갱신과 조건부 설정 한국어 지원",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/AH/releases/download/kr-6.1.1.8/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/AH/releases/download/kr-6.1.1.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/AH/releases/download/kr-6.1.1.8/latest.zip",
+    "LastUpdate": 1798479086,
+    "DownloadCount": 0
   }
 ]
