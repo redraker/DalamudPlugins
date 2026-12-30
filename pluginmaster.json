@@ -318,5 +318,38 @@
     "DownloadLinkTesting": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.10/latest.zip",
     "LastUpdate": 1798609223,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Sansflaire",
+    "Name": "Damage Meter (KR)",
+    "InternalName": "DamageMeter",
+    "AssemblyVersion": "0.4.8.2",
+    "Description": "파티별 가로 표와 추정 rDPS를 지원합니다. 파티원별 피해량, 회복량, DPS, HPS, 초과 회복량, 받은 피해량을 확인합니다. 최근 전투를 최대 20개까지 자동으로 기록하며 원하는 전투는 별도로 저장할 수 있습니다. 표시 항목과 막대 색상, 창 모양을 변경할 수 있습니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/DamageMeter",
+    "Tags": [
+      "combat",
+      "utility",
+      "meter",
+      "dps",
+      "parsing",
+      "한국어",
+      "미터기",
+      "회복량",
+      "KR"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "파티의 피해량과 회복량을 실시간으로 확인하세요.",
+    "AcceptsFeedback": false,
+    "Changelog": "콘텐츠 이름과 DPS·HPS 한 줄 표시, 회복량 표 및 글자 크기 설정 추가, 전투 분리와 리미트 브레이크 집계 개선",
+    "DownloadLinkInstall": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
+    "LastUpdate": 1798628307,
+    "DownloadCount": 0
   }
 ]
