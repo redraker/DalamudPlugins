@@ -1,0 +1,39 @@
+name: Damage Meter Korean release
+on:
+  push:
+    branches: ['build/dm-0481']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/DamageMeter
+          ref: 0f1363e86635f5f1a8f4348d6cfceab7dd13ad44
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build Damage Meter
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build src/DamageMeter.csproj -c Release -p:Version=0.4.8.1 -p:AssemblyVersion=0.4.8.1 -p:FileVersion=0.4.8.1
+      - name: Verify installation archive
+        run: |
+          $file = Get-ChildItem src/bin/Release -Recurse -Filter latest.zip | Select-Object -First 1
+          Expand-Archive $file.FullName package
+          foreach ($f in "SkiaSharp.dll","libSkiaSharp.dll") { if (!(Test-Path "package/$f")) { throw "Missing $f" } }
+          $m = Get-Content package/DamageMeter.json -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path package/DamageMeter.dll).Path)
+          if ($dll.Version.ToString() -ne '0.4.8.1' -or $m.AssemblyVersion -ne '0.4.8.1' -or $m.Name -ne 'Damage Meter (KR)') { throw 'Manifest mismatch' }
+          Compress-Archive -Path package/* -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DamageMeter-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
