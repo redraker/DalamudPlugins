@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: redraker/WC
-          ref: a0948fa1de8475f36097cb500229e69e7bd5edcf
+          ref: cb60151adfa3a3a929f62ddd7ac9b2acd349fc83
           submodules: recursive
           persist-credentials: false
       - uses: actions/setup-dotnet@v6
