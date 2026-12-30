@@ -1,0 +1,39 @@
+name: ICE Korean release
+on:
+  push:
+    branches: ['build/ice-1008']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/ICE
+          ref: 7770237564ce0bc93052cce75c8c52b6e675bf6f
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build ICE
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build ICE/ICE.csproj -c Release -p:Version=1.0.0.8 -p:AssemblyVersion=1.0.0.8 -p:FileVersion=1.0.0.8
+      - name: Verify installation archive
+        run: |
+          $file = Get-ChildItem ICE/bin/Release -Recurse -Filter latest.zip | Select-Object -First 1
+          Expand-Archive $file.FullName package
+          Copy-Item LICENSE package/LICENSE.txt
+          $m = Get-Content package/ICE.json -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path package/ICE.dll).Path)
+          if ($dll.Version.ToString() -ne '1.0.0.8' -or $m.AssemblyVersion -ne '1.0.0.8' -or $m.Name -ne 'Ice''s Cosmic Exploration (KR)') { throw 'Manifest mismatch' }
+          Compress-Archive -Path package/* -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ICE-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
