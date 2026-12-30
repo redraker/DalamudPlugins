@@ -255,5 +255,37 @@
     "DownloadLinkTesting": "https://github.com/redraker/BDTH/releases/download/kr-1.7.4.3/latest.zip",
     "LastUpdate": 1798608050,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Ice",
+    "Name": "Ice's Cosmic Exploration (KR)",
+    "InternalName": "ICE",
+    "AssemblyVersion": "1.0.0.8",
+    "Description": "마음껏 채집할 수 있게 도와주는 작은 도우미.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/ICE",
+    "Tags": [
+      "Gatherers",
+      "ICE",
+      "한국어",
+      "우주 개척",
+      "채집",
+      "아이스",
+      "KR"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://puni.sh/api/plugins/icon/70",
+    "Punchline": "우리 모두 필요했던 채집 동반자.",
+    "Changelog": "한국어 UI, 설정, 도움말, 직업명 및 임계값 용어를 개선했습니다.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/ICE/releases/download/kr-1.0.0.8/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/ICE/releases/download/kr-1.0.0.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/ICE/releases/download/kr-1.0.0.8/latest.zip",
+    "LastUpdate": 1798608297,
+    "DownloadCount": 0
   }
 ]
