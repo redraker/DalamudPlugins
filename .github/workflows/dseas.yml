@@ -1,0 +1,39 @@
+name: Distant Seas Korean release
+on:
+  push:
+    branches: ['build/dseas-1109']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/DSeas
+          ref: 6252970303eb5d976a4951adf1bfe2fd666ede70
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build Distant Seas
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build DistantSeas/DistantSeas.csproj -c Release -p:Version=1.1.0.9 -p:AssemblyVersion=1.1.0.9 -p:FileVersion=1.1.0.9
+      - name: Verify installation archive
+        run: |
+          $file = Get-ChildItem DistantSeas/bin/Release -Recurse -Filter latest.zip | Select-Object -First 1
+          Expand-Archive $file.FullName package
+          Copy-Item LICENSE package/LICENSE.txt
+          $m = Get-Content package/DistantSeas.json -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path package/DistantSeas.dll).Path)
+          if ($dll.Version.ToString() -ne '1.1.0.9' -or $m.AssemblyVersion -ne '1.1.0.9' -or $m.Name -ne 'Distant Seas (KR)') { throw 'Manifest mismatch' }
+          Compress-Archive -Path package/* -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DistantSeas-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
