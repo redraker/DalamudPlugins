@@ -182,5 +182,42 @@
     "DownloadLinkTesting": "https://github.com/redraker/Art/releases/download/kr-5.0.3.1/latest.zip",
     "LastUpdate": 1798606316,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Team Wrath",
+    "Name": "Wrath Combo (KR)",
+    "InternalName": "WrathCombo",
+    "AssemblyVersion": "1.0.4.30",
+    "Description": "직업별로 PvE와 PvP에서 사용할 기술 콤보와 자동 순환을 설정할 수 있습니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/WC",
+    "Tags": [
+      "combo",
+      "wrath",
+      "wrathcombo",
+      "auto",
+      "autorotation",
+      "rotation",
+      "pve",
+      "pvp",
+      "KR",
+      "한국어",
+      "레스콤보",
+      "직업"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
+    "Punchline": "직업별 기술 콤보를 버튼 하나로 사용하세요.",
+    "Changelog": "직업별 설정과 사용자 인터페이스에 한국어 번역을 적용했습니다.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/WC/releases/download/kr-1.0.4.30/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/WC/releases/download/kr-1.0.4.30/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/WC/releases/download/kr-1.0.4.30/latest.zip",
+    "LastUpdate": 1798606660,
+    "DownloadCount": 0
   }
 ]
