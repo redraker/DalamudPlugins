@@ -323,7 +323,7 @@
     "Author": "Sansflaire",
     "Name": "Damage Meter (KR)",
     "InternalName": "DamageMeter",
-    "AssemblyVersion": "0.4.8.4",
+    "AssemblyVersion": "0.4.8.5",
     "Description": "IINACT 설치 및 활성화가 필요합니다. 실시간 연동과 자체 집계 모드를 지원합니다. 추정 rDPS는 자체 집계에서 표시합니다. 파티원별 피해량, 회복량, DPS, HPS, 초과 회복량, 받은 피해량을 확인합니다. 최근 전투를 최대 20개까지 자동으로 기록하며 원하는 전투는 별도로 저장할 수 있습니다. 표시 항목과 막대 색상, 창 모양을 변경할 수 있습니다.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/redraker/DamageMeter",
@@ -345,11 +345,11 @@
     "LoadPriority": 0,
     "Punchline": "파티의 피해량과 회복량을 실시간으로 확인하세요.",
     "AcceptsFeedback": false,
-    "Changelog": "이 버전부터 IINACT를 설치하고 활성화해야 합니다. 미설치 시 설치 안내를 표시합니다. 회복 표는 기본으로 힐러만 표시하며 설정 → 표시에서 역할별로 조절할 수 있습니다. 미터기 창 테두리를 제거했습니다.",
-    "DownloadLinkInstall": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.4/latest.zip",
-    "LastUpdate": 1798635070,
+    "Changelog": "막대 색상에서 직업별 색상과 내 캐릭터 전용 색상을 설정할 수 있습니다. ACT 실시간 표에 추정 rDPS와 순위 정렬을 추가했습니다. 자체 전투 기록과 일치하지 않으면 —로 표시됩니다. IINACT 설치 및 활성화가 필요합니다.",
+    "DownloadLinkInstall": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.5/latest.zip",
+    "LastUpdate": 1798645110,
     "DownloadCount": 0
   }
 ]
