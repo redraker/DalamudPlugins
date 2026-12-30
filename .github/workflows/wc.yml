@@ -1,0 +1,39 @@
+name: WrathCombo Korean release
+on:
+  push:
+    branches: ['build/wc-10430']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/WC
+          ref: a0948fa1de8475f36097cb500229e69e7bd5edcf
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build WrathCombo
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build WrathCombo/WrathCombo.csproj -c Release
+      - name: Verify and package
+        run: |
+          $dir = 'WrathCombo/bin/Release'
+          $m = Get-Content "$dir/WrathCombo.json" -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path "$dir/WrathCombo.dll").Path)
+          if ($dll.Version.ToString() -ne '1.0.4.30' -or $m.AssemblyVersion -ne '1.0.4.30' -or $m.Name -ne 'Wrath Combo (KR)') { throw 'Manifest mismatch' }
+          Copy-Item LICENSE "$dir/LICENSE"
+          $files = Get-ChildItem $dir | Where-Object { $_.Name -notin 'WrathCombo','latest.zip' }
+          Compress-Archive -LiteralPath $files.FullName -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WrathCombo-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
