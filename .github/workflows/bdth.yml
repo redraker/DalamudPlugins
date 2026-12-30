@@ -1,0 +1,39 @@
+name: Burning Down the House Korean release
+on:
+  push:
+    branches: ['build/bdth-1743']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/BDTH
+          ref: e12a0dc70c9751ed70bff0a49a8255e934ed9db2
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build Burning Down the House
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build BDTHPlugin/BDTHPlugin.csproj -c Release -p:Version=1.7.4.3 -p:AssemblyVersion=1.7.4.3 -p:FileVersion=1.7.4.3
+      - name: Verify installation archive
+        run: |
+          $file = Get-ChildItem BDTHPlugin/bin/Release -Recurse -Filter latest.zip | Select-Object -First 1
+          Expand-Archive $file.FullName package
+          if ($null -eq $file) { throw "Missing package" }
+          $m = Get-Content package/BDTHPlugin.json -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path package/BDTHPlugin.dll).Path)
+          if ($dll.Version.ToString() -ne '1.7.4.3' -or $m.AssemblyVersion -ne '1.7.4.3' -or $m.Name -ne 'Burning Down the House (KR)') { throw 'Manifest mismatch' }
+          Compress-Archive -Path package/* -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BDTH-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
