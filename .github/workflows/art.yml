@@ -1,0 +1,39 @@
+name: Artisan Korean release
+on:
+  push:
+    branches: ['build/art-5031']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: redraker/Art
+          ref: 0a5aa7b69fb300aa03fc8675a99a72652fcbffff
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build Artisan
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA/XIVLauncher/addon/Hooks/dev"
+          dotnet build Artisan/Artisan.csproj -c Release
+      - name: Verify and package
+        run: |
+          $dir = 'Artisan/bin/Release'
+          $m = Get-Content "$dir/Artisan.json" -Raw | ConvertFrom-Json
+          $dll = [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path "$dir/Artisan.dll").Path)
+          if ($dll.Version.ToString() -ne '5.0.3.1' -or $m.AssemblyVersion -ne '5.0.3.1' -or $m.Name -ne 'Artisan (KR)') { throw 'Manifest mismatch' }
+          Copy-Item LICENCE.md "$dir/LICENCE.md"
+          $files = Get-ChildItem $dir | Where-Object { $_.Name -notin 'Artisan','latest.zip' }
+          Compress-Archive -LiteralPath $files.FullName -DestinationPath latest.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Artisan-KR
+          path: latest.zip
+          retention-days: 1
+          if-no-files-found: error
