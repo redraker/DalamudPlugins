@@ -152,5 +152,35 @@
     "DownloadLinkTesting": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
     "LastUpdate": 1798480251,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Taurenkey (Puni.sh)",
+    "Name": "Artisan (KR)",
+    "InternalName": "Artisan",
+    "AssemblyVersion": "5.0.3.1",
+    "Description": "제작 목록과 매크로를 관리하고 전문가 제작에서 다음 작업을 선택하도록 돕습니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/Art",
+    "Tags": [
+      "crafting",
+      "KR",
+      "한국어",
+      "제작",
+      "아티산"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://s3.puni.sh/media/plugin/6/icon-3h8wd5b9qr.png",
+    "Punchline": "전문가 제작을 지원하는 제작 도우미입니다.",
+    "Changelog": "전문가 제작 솔버의 확률 표본 추출 방식과 다음 단계 예측을 개선했습니다.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/Art/releases/download/kr-5.0.3.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/Art/releases/download/kr-5.0.3.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/Art/releases/download/kr-5.0.3.1/latest.zip",
+    "LastUpdate": 1798606316,
+    "DownloadCount": 0
   }
 ]
