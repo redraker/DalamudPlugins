@@ -291,8 +291,8 @@
   {
     "Author": "NotNite",
     "Name": "Distant Seas (KR)",
-    "InternalName": "DistantSeas",
-    "AssemblyVersion": "1.1.0.9",
+    "InternalName": "DistantSeasKR",
+    "AssemblyVersion": "1.1.0.10",
     "Description": "먼바다 낚시용 미끼 추천, 항해 기록, 업적 진행도 추적, 전 세계 순위표를 제공합니다.\n\n아이콘 출처: Mutant Standard",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/redraker/DSeas",
@@ -311,12 +311,12 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/NotNite/DistantSeas/main/Data/icon.png",
     "Punchline": "먼바다 낚시 도우미",
-    "Changelog": "한국어 UI와 언어 선택 기능을 추가했습니다.",
+    "Changelog": "공식판과 구별되도록 한글판의 내부 이름을 DistantSeasKR로 변경했습니다.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.9/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.9/latest.zip",
-    "DownloadLinkTesting": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.9/latest.zip",
-    "LastUpdate": 1798608553,
+    "DownloadLinkInstall": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.10/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.10/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/DSeas/releases/download/kr-1.1.0.10/latest.zip",
+    "LastUpdate": 1798609223,
     "DownloadCount": 0
   }
 ]
