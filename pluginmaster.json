@@ -115,8 +115,8 @@
   {
     "Author": "Critical_Impact",
     "Name": "Allagan Tools (KR)",
-    "InternalName": "InventoryTools",
-    "AssemblyVersion": "15.1.1.1",
+    "InternalName": "InventoryToolsKR",
+    "AssemblyVersion": "15.1.1.2",
     "Description": "소지품과 보관 위치를 검색하고 아이템 획득처와 장터 가격을 확인할 수 있습니다.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/redraker/ITools",
@@ -145,12 +145,12 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/icon.png",
     "Punchline": "캐릭터와 집사의 보유 아이템을 한 번에 검색하세요.",
-    "Changelog": "설정 및 아이템 획득처 번역 추가, 가격 천 단위 콤마 표기",
+    "Changelog": "공식 플러그인 이름 충돌을 방지하기 위해 한국 전용 독립판으로 출시했습니다.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.1/latest.zip",
-    "LastUpdate": 1798480251,
+    "DownloadLinkInstall": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/ITools/releases/download/kr-15.1.1.2/latest.zip",
+    "LastUpdate": 1798607610,
     "DownloadCount": 0
   },
   {
