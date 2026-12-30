@@ -323,8 +323,8 @@
     "Author": "Sansflaire",
     "Name": "Damage Meter (KR)",
     "InternalName": "DamageMeter",
-    "AssemblyVersion": "0.4.8.2",
-    "Description": "파티별 가로 표와 추정 rDPS를 지원합니다. 파티원별 피해량, 회복량, DPS, HPS, 초과 회복량, 받은 피해량을 확인합니다. 최근 전투를 최대 20개까지 자동으로 기록하며 원하는 전투는 별도로 저장할 수 있습니다. 표시 항목과 막대 색상, 창 모양을 변경할 수 있습니다.",
+    "AssemblyVersion": "0.4.8.3",
+    "Description": "ACT / IINACT 실시간 연동과 자체 집계 모드를 지원합니다. 추정 rDPS는 자체 집계에서 표시합니다. 파티원별 피해량, 회복량, DPS, HPS, 초과 회복량, 받은 피해량을 확인합니다. 최근 전투를 최대 20개까지 자동으로 기록하며 원하는 전투는 별도로 저장할 수 있습니다. 표시 항목과 막대 색상, 창 모양을 변경할 수 있습니다.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/redraker/DamageMeter",
     "Tags": [
@@ -345,11 +345,11 @@
     "LoadPriority": 0,
     "Punchline": "파티의 피해량과 회복량을 실시간으로 확인하세요.",
     "AcceptsFeedback": false,
-    "Changelog": "콘텐츠 이름과 DPS·HPS 한 줄 표시, 회복량 표 및 글자 크기 설정 추가, 전투 분리와 리미트 브레이크 집계 개선",
-    "DownloadLinkInstall": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.2/latest.zip",
-    "LastUpdate": 1798628307,
+    "Changelog": "설정 → 집계 방식에서 ACT / IINACT 실시간 연동을 켤 수 있습니다. 소환수를 주인에게 합산하고 DPS·HPS, 극대화율, 보호막을 표시합니다. 기존 자체 집계와 추정 rDPS는 별도로 유지됩니다.",
+    "DownloadLinkInstall": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.3/latest.zip",
+    "LastUpdate": 1798634394,
     "DownloadCount": 0
   }
 ]
