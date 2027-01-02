@@ -387,5 +387,35 @@
     "DownloadLinkTesting": "https://github.com/redraker/QB/releases/download/2.3.3.10/QoLBarKR.zip",
     "LastUpdate": 1798886808,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Ottermandias, Nylfae, Adam, Wintermute",
+    "Name": "Penumbra (KR)",
+    "Punchline": "실시간 모드 로더 및 관리자.",
+    "Description": "파이널 판타지 XIV의 실시간 모드 로더 및 관리자. 비공식 한국어 빌드이며 한국 서버 호환 및 의존성 보안 패치가 적용되었습니다. 실제 게임 내 검증은 아직 진행하지 않았습니다. 공식판과 동시에 설치하지 마세요.",
+    "InternalName": "Penumbra",
+    "AssemblyVersion": "1.7.2.1",
+    "RepoUrl": "https://github.com/redraker/Pb",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "modding",
+      "texture",
+      "KR",
+      "한국어",
+      "Penumbra"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 69420,
+    "LoadRequiredState": 2,
+    "LoadSync": true,
+    "IconUrl": "https://raw.githubusercontent.com/redraker/Pb/1.7.2.1/images/icon.png",
+    "CanUnloadAsync": false,
+    "ImageUrls": [],
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/Pb/releases/download/1.7.2.1/Penumbra-KR-1.7.2.1.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/Pb/releases/download/1.7.2.1/Penumbra-KR-1.7.2.1.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/Pb/releases/download/1.7.2.1/Penumbra-KR-1.7.2.1.zip",
+    "LastUpdate": 1798891899,
+    "DownloadCount": 0
   }
 ]
