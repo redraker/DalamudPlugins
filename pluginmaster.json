@@ -351,5 +351,41 @@
     "DownloadLinkTesting": "https://github.com/redraker/DamageMeter/releases/download/kr-0.4.8.8/latest.zip",
     "LastUpdate": 1798862133,
     "DownloadCount": 0
+  },
+  {
+    "Author": "UnknownX",
+    "Name": "QoL Bar (KR)",
+    "InternalName": "QoLBar",
+    "AssemblyVersion": "2.3.3.10",
+    "Description": "한국 서버용 사용자 지정 단축바. 플러그인 명령·아이콘·단축키와 메뉴 한글화를 지원합니다. 호환되지 않는 확장 매크로는 비활성화됩니다. 게임 내 동작 확인이 필요한 시험판입니다.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/redraker/QB",
+    "Tags": [
+      "UI",
+      "Utility",
+      "Hotbar",
+      "Shortcut",
+      "KR",
+      "한국어",
+      "단축바"
+    ],
+    "CategoryTags": [
+      "UI",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [],
+    "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/QoLBar/images/icon.png",
+    "Punchline": "플러그인 단축바와 아이콘을 편리하게 관리",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/redraker/QB/releases/download/2.3.3.10/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/redraker/QB/releases/download/2.3.3.10/latest.zip",
+    "DownloadLinkTesting": "https://github.com/redraker/QB/releases/download/2.3.3.10/latest.zip",
+    "LastUpdate": 1798886211,
+    "DownloadCount": 0
   }
 ]
